@@ -1,9 +1,6 @@
-### EarthWalkSoftware/kaptain-debian
+### EarthWalkSoftware/kaptain-debian  
 
-____
-
-### kaptain-debian
-The *earthwalksoftware/kaptain-debian* docker container installs the *Kaptain* package and configures the container for use by a calling container. 
+The [earthwalksoftware/kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian) docker container installs the *Kaptain* package and configures the container for use by a calling container. 
 
 ____
 
