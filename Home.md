@@ -1,7 +1,24 @@
 # EarthWalkSoftware/kaptain-debian
 
 ## kaptain-debian
-*earthwalksoftware/kaptain-debian* builds upon *earthwalksoftware/debian-base-gui* to include basic graphical dialog packages and framework setup.  
+The *earthwalksoftware/kaptain-debian* docker container installs the *Kaptain* package and configures the container for use by a calling container. 
 
 ____
 
+The following wiki pages are available:
+
+  - [kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)
+    + An overview of the **kaptain-debian** container.
+
+  - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)
+    + How to understand the Docker Tags.
+
+____
+
+  - [docker image](https://hub.docker.com/r/earthwalksoftware/kaptain-debian/)
+    + Pre-built docker images.
+
+  - [GitHub]()
+    + Source for **kaptain-debian**.
+
+____
