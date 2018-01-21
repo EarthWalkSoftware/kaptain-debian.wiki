@@ -5,7 +5,7 @@ _____________________
 
 [Kaptain](http://kaptain.sourceforge.net/) is a universal graphical front-end tool, and an *API*, for creating a graphical user interface for a command-line program without having to learn a programming language or how to embed a graphical library in an application.  
 
-When run as a standalone front-end dialog for command-line program execution, a simple script *grammar* is used to describe possible arguments for the program and [Kaptain](http://kaptain.sourceforge.net/) produces a graphical dialog for the user to configure command line arguments.  
+When run as a standalone front-end dialog for command-line program execution, a simple script *grammar* is used to describe possible arguments for the program.  [Kaptain](http://kaptain.sourceforge.net/) produces a graphical dialog for the user to configure command line arguments.  
 
 [Kaptain](http://kaptain.sourceforge.net/) is a *Source Forge* project.  For further details about [Kaptain](http://kaptain.sourceforge.net/), it's capabilities, samples, links to documentation, and source code, visit http://kaptain.sourceforge.net/  
 
