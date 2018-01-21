@@ -15,10 +15,18 @@ The following wiki pages are available:
 
 ____
 
+External Links:
+
   - [docker image](https://hub.docker.com/r/earthwalksoftware/kaptain-debian/)
     + Pre-built docker images.
 
   - [GitHub](https://github.com/EarthWalkSoftware/kaptain-debian)
     + Source for **kaptain-debian**.
+
+  - [Kaptain](http://kaptain.sourceforge.net/)  
+    + The original Kaptain project on SourceForge.
+
+  - [mviereck/kaptain](https://github.com/mviereck/kaptain)
+    + Kaptain version 0.73-2.
 
 ____
