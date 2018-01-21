@@ -31,14 +31,3 @@ The [earthwalksoftware/kaptain-debian](https://hub.docker.com/r/earthwalksoftwar
 
 then run the *kaptain* application (*/usr/bin/kaptain*) and pass the required options following the command.
 
-_____________________
-
-### Using the container
-
-Refer to the [EarthWalk Software Kaptain-Debian Wiki](https://github.com/EarthWalkSoftware/kaptain-menu-debian/wiki) for several samples of how to extend and use the *earthwalksoftware/kaptain-debian* container.
-
-_____________________
-
-#### Licensed by The MIT License
-Read the license at the [EarthWalk Software Kaptain-Debian Wiki](https://github.com/EarthWalkSoftware/kaptain-debian/wiki).
-
