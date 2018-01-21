@@ -18,7 +18,7 @@ ____
   - [docker image](https://hub.docker.com/r/earthwalksoftware/kaptain-debian/)
     + Pre-built docker images.
 
-  - [GitHub]()
+  - [GitHub](https://github.com/EarthWalkSoftware/kaptain-debian)
     + Source for **kaptain-debian**.
 
 ____
