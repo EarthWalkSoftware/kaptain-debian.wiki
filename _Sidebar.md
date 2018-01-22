@@ -7,7 +7,7 @@ ____
 
 ____  
 
-[Docker Image](https://hub.docker.com/r/earthwalksoftware/kaptain-debian/)  
+[Docker Image](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)  
 
 [GitHub Source](https://github.com/EarthWalkSoftware/kaptain-debian)
 
