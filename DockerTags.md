@@ -47,6 +47,7 @@ The following table shows the relationship between the current **Docker Tag** _n
 
 **NOTES**:  
   - The GitHub **Master** branch is the source for the Docker **latest** tag.  
-  - The highest numbered Docker tag (e.g. - 2.0.0) is the same as the Docker **latest** tag.  
-  - The 9.2 tag is the same as 1.0.0, the 9.3 tag is the same as the 2.0.0 tag.
+  - The **highest numbered** Docker tag (e.g. - _2.0.0_) is the same as the Docker **latest** tag.  
+  - The **9.2** tag is the same as **1.0.0**, 
+  - The **9.3** tag is the same as the **2.0.0** tag.
 
