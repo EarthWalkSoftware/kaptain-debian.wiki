@@ -35,6 +35,10 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td colspan=2>&nbsp;</td>
     </tr>
     <tr>
+      <td>1.0.1</td>
+      <td>1.0.1</td>
+    </tr>
+    <tr>
       <td>1.0.0</td>
       <td>1.0.1</td>
     </tr>
