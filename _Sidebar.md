@@ -2,6 +2,7 @@
 ____  
 
 [kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)  
+  + [Internal Documentation](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/Internal-Documentation)  
 
 [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)  
 
