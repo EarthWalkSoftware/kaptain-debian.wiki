@@ -20,6 +20,10 @@ The following table shows the relationship between the current **Docker Tag** _n
       <td>2.0.0</td>
     </tr>
     <tr>
+      <td>2.0.3</td>
+      <td>2.0.0</td>
+    </tr>
+    <tr>
       <td>2.0.1</td>
       <td>2.0.0</td>
     </tr>
