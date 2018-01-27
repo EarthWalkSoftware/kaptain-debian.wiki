@@ -1,7 +1,7 @@
 [Home](https://github.com/EarthWalkSoftware/kaptain-debian/wiki)  
 ____  
 
-[kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debain)  
+[kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)  
 
 [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)  
 
