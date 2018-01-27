@@ -6,10 +6,9 @@ The following wiki pages are available:
 
   - [kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)
     + An overview of the **kaptain-debian** container.
-
+    + [Internal Documentation](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/Internal-Documentation)  
   - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)
     + How to understand the Docker Tags.
-    + [Internal Documentation](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/Internal-Documentation)  
 ____
 
 External Links:
