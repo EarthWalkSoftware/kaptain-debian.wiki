@@ -1,9 +1,7 @@
 ### EarthWalkSoftware/kaptain-debian  
 
 The [earthwalksoftware/kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian) docker container installs the *Kaptain* package and configures the container for use by a calling container, or as an _API_ server. 
-
 ____
-
 The following wiki pages are available:
 
   - [kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)
@@ -11,7 +9,7 @@ The following wiki pages are available:
 
   - [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)
     + How to understand the Docker Tags.
-
+    + [Internal Documentation](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/Internal-Documentation)  
 ____
 
 External Links:
