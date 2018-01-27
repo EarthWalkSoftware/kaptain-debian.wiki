@@ -6,8 +6,8 @@ ____
 [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)  
 ____  
 [Docker Image](https://hub.docker.com/r/earthwalksoftware/kaptain-debian/)  
-[GitHub Source](https://github.com/EarthWalkSoftware/kaptain-debian)
-____
-[Kaptain](http://kaptain.sourceforge.net/)
-[mviereck/kaptain](https://github.com/mviereck/kaptain)
+[GitHub Source](https://github.com/EarthWalkSoftware/kaptain-debian)  
+____  
+[Kaptain](http://kaptain.sourceforge.net/)  
+[mviereck/kaptain](https://github.com/mviereck/kaptain)  
 
