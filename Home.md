@@ -14,6 +14,6 @@ ____
 External Links:
 
   - [Kaptain](http://kaptain.sourceforge.net/) - The original Kaptain project on SourceForge.  
-  - [mviereck/kaptain](https://github.com/mviereck/kaptain) - Kaptain version 0.73-2.
-
+  - [mviereck/kaptain](https://github.com/mviereck/kaptain) - Kaptain version 0.73-2.  
+  - [EarthWalk Software Wiki]()  
 ____
