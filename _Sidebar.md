@@ -1,6 +1,6 @@
 [EarthWalk Software](https://github.com/EarthWalkSoftware/earthwalksoftware.github.io/wiki)  
 ____  
-[kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)  
+[EarthWalkSoftware/kaptain-debian](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/kaptain-debian)  
   + [Home](https://github.com/EarthWalkSoftware/kaptain-debian/wiki)  
   + [Internal Documentation](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/Internal-Documentation)  
   + [Docker Tags](https://github.com/EarthWalkSoftware/kaptain-debian/wiki/DockerTags)  
